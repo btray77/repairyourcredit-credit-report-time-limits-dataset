@@ -1,0 +1,23 @@
+id,who,deadline_for,time_allowed,citation,source_url
+C01,Credit bureau,Finish a reinvestigation of your dispute,30 days from receipt,15 U.S.C. 1681i(a)(1)(A),https://www.law.cornell.edu/uscode/text/15/1681i
+C02,Credit bureau,Extend the reinvestigation if you send relevant new information during it,up to 15 more days,15 U.S.C. 1681i(a)(1)(B),https://www.law.cornell.edu/uscode/text/15/1681i
+C03,Credit bureau,Finish a dispute filed after you get your free annual report,45 days,15 U.S.C. 1681j(a)(3); CFPB,https://www.consumerfinance.gov/ask-cfpb/how-long-does-it-take-to-repair-an-error-on-a-credit-report-en-1339/
+C04,Credit bureau,Send your dispute to the company that furnished the item,5 business days,15 U.S.C. 1681i(a)(2)(A),https://www.law.cornell.edu/uscode/text/15/1681i
+C05,Credit bureau,Send you the written results,5 business days after it finishes,15 U.S.C. 1681i(a)(6)(A),https://www.law.cornell.edu/uscode/text/15/1681i
+C06,Credit bureau,Tell you if a deleted item is put back,5 business days after reinsertion,15 U.S.C. 1681i(a)(5)(B)(ii),https://www.law.cornell.edu/uscode/text/15/1681i
+C07,Credit bureau,"Tell you it found a dispute frivolous, and why",5 business days,15 U.S.C. 1681i(a)(3)(B),https://www.law.cornell.edu/uscode/text/15/1681i
+C08,You,Add a statement of dispute if the result does not settle it,no deadline; bureau may cap it at 100 words,15 U.S.C. 1681i(b),https://www.law.cornell.edu/uscode/text/15/1681i
+C09,Furnisher (lender or collector),Investigate a dispute you send it directly,generally 30 days,CFPB; 15 U.S.C. 1681s-2,https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/
+C10,Credit bureau,Place a security freeze you request online or by phone,1 business day,15 U.S.C. 1681c-1(i)(2)(A),https://www.law.cornell.edu/uscode/text/15/1681c-1
+C11,Credit bureau,Place a security freeze you request by mail,3 business days,15 U.S.C. 1681c-1(i)(2)(A),https://www.law.cornell.edu/uscode/text/15/1681c-1
+C12,Credit bureau,Lift a freeze you request online or by phone,1 hour,15 U.S.C. 1681c-1(i)(3)(C),https://www.law.cornell.edu/uscode/text/15/1681c-1
+C13,Credit bureau,Lift a freeze you request by mail,3 business days,15 U.S.C. 1681c-1(i)(3)(C),https://www.law.cornell.edu/uscode/text/15/1681c-1
+C14,Credit bureau,Keep an initial fraud alert,at least 1 year,15 U.S.C. 1681c-1(a)(1),https://www.law.cornell.edu/uscode/text/15/1681c-1
+C15,Credit bureau,Keep an extended fraud alert (needs an identity theft report),7 years,15 U.S.C. 1681c-1(b)(1),https://www.law.cornell.edu/uscode/text/15/1681c-1
+C16,Credit bureau,Keep an active duty alert,at least 12 months,15 U.S.C. 1681c-1(c),https://www.law.cornell.edu/uscode/text/15/1681c-1
+C17,Debt collector,Send the written validation notice after first contact,within 5 days,15 U.S.C. 1692g(a),https://www.law.cornell.edu/uscode/text/15/1692g
+C18,You,Dispute the debt in writing so the collector must pause and verify,30 days after you receive the notice,"15 U.S.C. 1692g(a)(3)-(4), (b)",https://www.law.cornell.edu/uscode/text/15/1692g
+C19,Debt collector,Assume you received the validation notice,"at least 5 days after sending, not counting weekends and federal holidays",12 CFR 1006.34(b)(5),https://www.law.cornell.edu/cfr/text/12/1006.34
+C20,You,Cancel a credit repair contract without penalty,before midnight of the 3rd business day,15 U.S.C. 1679e(a),https://www.law.cornell.edu/uscode/text/15/1679e
+C21,Credit repair company,Wait before doing any work after you sign,3 business days,15 U.S.C. 1679d(a)(2),https://www.law.cornell.edu/uscode/text/15/1679d
+C22,Credit repair company,Take payment,only after the service is fully performed,15 U.S.C. 1679b(b),https://www.law.cornell.edu/uscode/text/15/1679b

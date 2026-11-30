@@ -1,0 +1,178 @@
+[
+ {
+  "id": "C01",
+  "who": "Credit bureau",
+  "deadline_for": "Finish a reinvestigation of your dispute",
+  "time_allowed": "30 days from receipt",
+  "citation": "15 U.S.C. 1681i(a)(1)(A)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681i"
+ },
+ {
+  "id": "C02",
+  "who": "Credit bureau",
+  "deadline_for": "Extend the reinvestigation if you send relevant new information during it",
+  "time_allowed": "up to 15 more days",
+  "citation": "15 U.S.C. 1681i(a)(1)(B)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681i"
+ },
+ {
+  "id": "C03",
+  "who": "Credit bureau",
+  "deadline_for": "Finish a dispute filed after you get your free annual report",
+  "time_allowed": "45 days",
+  "citation": "15 U.S.C. 1681j(a)(3); CFPB",
+  "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-it-take-to-repair-an-error-on-a-credit-report-en-1339/"
+ },
+ {
+  "id": "C04",
+  "who": "Credit bureau",
+  "deadline_for": "Send your dispute to the company that furnished the item",
+  "time_allowed": "5 business days",
+  "citation": "15 U.S.C. 1681i(a)(2)(A)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681i"
+ },
+ {
+  "id": "C05",
+  "who": "Credit bureau",
+  "deadline_for": "Send you the written results",
+  "time_allowed": "5 business days after it finishes",
+  "citation": "15 U.S.C. 1681i(a)(6)(A)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681i"
+ },
+ {
+  "id": "C06",
+  "who": "Credit bureau",
+  "deadline_for": "Tell you if a deleted item is put back",
+  "time_allowed": "5 business days after reinsertion",
+  "citation": "15 U.S.C. 1681i(a)(5)(B)(ii)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681i"
+ },
+ {
+  "id": "C07",
+  "who": "Credit bureau",
+  "deadline_for": "Tell you it found a dispute frivolous, and why",
+  "time_allowed": "5 business days",
+  "citation": "15 U.S.C. 1681i(a)(3)(B)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681i"
+ },
+ {
+  "id": "C08",
+  "who": "You",
+  "deadline_for": "Add a statement of dispute if the result does not settle it",
+  "time_allowed": "no deadline; bureau may cap it at 100 words",
+  "citation": "15 U.S.C. 1681i(b)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681i"
+ },
+ {
+  "id": "C09",
+  "who": "Furnisher (lender or collector)",
+  "deadline_for": "Investigate a dispute you send it directly",
+  "time_allowed": "generally 30 days",
+  "citation": "CFPB; 15 U.S.C. 1681s-2",
+  "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"
+ },
+ {
+  "id": "C10",
+  "who": "Credit bureau",
+  "deadline_for": "Place a security freeze you request online or by phone",
+  "time_allowed": "1 business day",
+  "citation": "15 U.S.C. 1681c-1(i)(2)(A)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681c-1"
+ },
+ {
+  "id": "C11",
+  "who": "Credit bureau",
+  "deadline_for": "Place a security freeze you request by mail",
+  "time_allowed": "3 business days",
+  "citation": "15 U.S.C. 1681c-1(i)(2)(A)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681c-1"
+ },
+ {
+  "id": "C12",
+  "who": "Credit bureau",
+  "deadline_for": "Lift a freeze you request online or by phone",
+  "time_allowed": "1 hour",
+  "citation": "15 U.S.C. 1681c-1(i)(3)(C)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681c-1"
+ },
+ {
+  "id": "C13",
+  "who": "Credit bureau",
+  "deadline_for": "Lift a freeze you request by mail",
+  "time_allowed": "3 business days",
+  "citation": "15 U.S.C. 1681c-1(i)(3)(C)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681c-1"
+ },
+ {
+  "id": "C14",
+  "who": "Credit bureau",
+  "deadline_for": "Keep an initial fraud alert",
+  "time_allowed": "at least 1 year",
+  "citation": "15 U.S.C. 1681c-1(a)(1)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681c-1"
+ },
+ {
+  "id": "C15",
+  "who": "Credit bureau",
+  "deadline_for": "Keep an extended fraud alert (needs an identity theft report)",
+  "time_allowed": "7 years",
+  "citation": "15 U.S.C. 1681c-1(b)(1)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681c-1"
+ },
+ {
+  "id": "C16",
+  "who": "Credit bureau",
+  "deadline_for": "Keep an active duty alert",
+  "time_allowed": "at least 12 months",
+  "citation": "15 U.S.C. 1681c-1(c)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1681c-1"
+ },
+ {
+  "id": "C17",
+  "who": "Debt collector",
+  "deadline_for": "Send the written validation notice after first contact",
+  "time_allowed": "within 5 days",
+  "citation": "15 U.S.C. 1692g(a)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1692g"
+ },
+ {
+  "id": "C18",
+  "who": "You",
+  "deadline_for": "Dispute the debt in writing so the collector must pause and verify",
+  "time_allowed": "30 days after you receive the notice",
+  "citation": "15 U.S.C. 1692g(a)(3)-(4), (b)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1692g"
+ },
+ {
+  "id": "C19",
+  "who": "Debt collector",
+  "deadline_for": "Assume you received the validation notice",
+  "time_allowed": "at least 5 days after sending, not counting weekends and federal holidays",
+  "citation": "12 CFR 1006.34(b)(5)",
+  "source_url": "https://www.law.cornell.edu/cfr/text/12/1006.34"
+ },
+ {
+  "id": "C20",
+  "who": "You",
+  "deadline_for": "Cancel a credit repair contract without penalty",
+  "time_allowed": "before midnight of the 3rd business day",
+  "citation": "15 U.S.C. 1679e(a)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1679e"
+ },
+ {
+  "id": "C21",
+  "who": "Credit repair company",
+  "deadline_for": "Wait before doing any work after you sign",
+  "time_allowed": "3 business days",
+  "citation": "15 U.S.C. 1679d(a)(2)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1679d"
+ },
+ {
+  "id": "C22",
+  "who": "Credit repair company",
+  "deadline_for": "Take payment",
+  "time_allowed": "only after the service is fully performed",
+  "citation": "15 U.S.C. 1679b(b)",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1679b"
+ }
+]
